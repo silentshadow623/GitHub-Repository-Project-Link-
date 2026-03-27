@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <title>Quantum Simulator</title>
+  <p style="opacity:0.7;">Interactive visualization of quantum computation</p>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>Quantum Algorithm Simulator</h1>
+    <h3 id="stepIndicator">Step: 0</h3>
+
+   
+
+<div class="card">
+  <h2>Select Algorithm</h2>
+  <select id="algorithmSelect" class="dropdown">
+    <option value="deutsch">Deutsch Algorithm</option>
+    <option value="grover">Grover's Algorithm (Basic)</option>
+  </select>
+</div>
+
+    <div class="buttons">
+      <button onclick="nextStep()">Next Step</button>
+      <button onclick="reset()">Reset</button>
+      <button onclick="autoRun()">Auto Run</button>
+    </div>
+
+    <div class="card">
+      <h2>Current State</h2>
+      <p id="stateText">Initial State</p>
+    </div>
+
+    <div class="card">
+      <h2>Explanation</h2>
+      <p id="explanationText">-</p>
+    </div>
+
+    <div class="card">
+      <h2>⚛️ Quantum Circuit</h2>
+      <p id="circuitText">
+  Input:   |0⟩ → H → f(x) → H → Measure<br>
+  Ancilla: |1⟩ → H → f(x)
+</p>
+    </div>
+
+    <div class="card">
+      <h2>Result</h2>
+      <p id="resultText">-</p>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,66 @@
+body {
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+}
+
+.container {
+  margin-top: 40px;
+}
+
+h1 {
+  color: cyan;
+}
+
+.buttons {
+  margin: 20px;
+}
+
+button {
+  padding: 12px 20px;
+  margin: 10px;
+  font-size: 16px;
+  border-radius: 10px;
+  background: cyan;
+  color: black;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.1);
+  background: #22d3ee;
+}
+
+.card {
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+#resultText {
+  font-size: 22px;
+  color: #00ff88;
+  font-weight: bold;
+}
+
+#circuitText {
+  font-family: 'Courier New', monospace;
+  font-size: 18px;
+  color: #22d3ee;
+  line-height: 1.8;
+  letter-spacing: 1px;
+}
+
+.dropdown {
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: none;
+  background: cyan;
+  color: black;
+  cursor: pointer;
+}
